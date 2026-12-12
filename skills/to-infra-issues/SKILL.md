@@ -1,6 +1,7 @@
 ---
 name: to-infra-issues
 description: Break an infrastructure plan, IaC spec, migration, or platform change into dependency-aware, apply-safe issues for an issue tracker. Use when converting Infrastructure as Code work into implementation tickets.
+disable-model-invocation: true
 ---
 
 # To Infra Issues

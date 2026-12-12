@@ -1,6 +1,7 @@
 ---
 name: worktrunk-workflow
 description: Worktrunk workflow for Ray's bare Git repositories. Use when setting up Worktrunk or a repository, starting substantive code changes, managing a task worktree, integrating completed work, cleaning up worktrees, or migrating a conventional clone.
+disable-model-invocation: true
 ---
 
 # Worktrunk workflow
