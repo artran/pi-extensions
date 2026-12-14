@@ -6,17 +6,16 @@ import { Box, Text } from "@earendil-works/pi-tui";
  * OpenCode Go models for routine, high-volume tasks.
  * Authenticate both providers through /login before using these routes.
  *
- * GPT-6.2 generation (Nov 2026): Sol keeps 6.1 Sol's pricing and 500k
- * context while scoring higher and using fewer tokens, so HEAVY tracks
- * Sol directly. Astra is OpenAI's best visual/web/3D model but has a
- * 272k window and ~4x Sol's token price, so it only owns VISUAL.
+ * Sol keeps the 500k context window for HEAVY work. Astra is reserved
+ * for VISUAL work: it has a shorter window and higher token rates.
+ * OpenCode Go uses Flash models for volume and GLM 5.4 for judgment.
  */
 const TIERS = {
   HEAVY: "openai-codex/gpt-6.2-sol",
-  VISUAL: "openai-codex/gpt-6.2-astra",
-  WORKHORSE: "opencode-go/qwen3.7-plus",
+  VISUAL: "openai-codex/gpt-6.3-astra",
+  WORKHORSE: "opencode-go/qwen3.8-flash",
   FAST: "opencode-go/deepseek-v4.1-flash",
-  SMART: "opencode-go/glm-5.3-flash",
+  SMART: "opencode-go/glm-5.4",
 };
 
 /**
